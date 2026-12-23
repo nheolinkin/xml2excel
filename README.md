@@ -4,6 +4,8 @@ Công cụ nhỏ gọn trên Windows dùng để gom dữ liệu từ các file 
 
 Dự án được viết bằng Python (`tkinter`, `openpyxl`, `pdfplumber`) và đóng gói thành phiên bản Portable bằng PyInstaller.
 
+![Giao diện ứng dụng XML2Excel](https://raw.githubusercontent.com/nheolinkin/xml2excel/main/screenshot/Screenshot%202026-12-23%20211812.png)
+
 ## Có gì bên trong?
 
 - Hỗ trợ quét thư mục (có tùy chọn quét cả thư mục con) chứa lẫn cả XML và PDF.
