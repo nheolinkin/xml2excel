@@ -4,6 +4,16 @@ Công cụ nhỏ gọn trên Windows dùng để gom dữ liệu từ các file 
 
 Dự án được viết bằng Python (`tkinter`, `openpyxl`, `pdfplumber`) và đóng gói thành phiên bản Portable bằng PyInstaller.
 
+## Nguồn tham khảo
+
+File `template.xlsx` sử dụng trong dự án được tham khảo theo mẫu từ dự án **Captcha_Tracuuthue** – công cụ tra cứu hóa đơn online tự động theo lô, do tác giả **Nguyen Ngoc Tu** phát triển.
+
+- **Tên dự án:** [Captcha_Tracuuthue](https://github.com/nntu/Captcha_Tracuuthue)
+- **Tác giả:** Nguyen Ngoc Tu
+- **GitHub Repository:** https://github.com/nntu/Captcha_Tracuuthue
+
+Xin ghi nhận và chân thành cảm ơn tác giả đã chia sẻ.
+
 ![Giao diện ứng dụng XML2Excel](https://github.com/nheolinkin/xml2excel/blob/main/screenshot/app.png)
 
 ## Có gì bên trong?
