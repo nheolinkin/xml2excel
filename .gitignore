@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-build/
+venv/
+
+# PyInstaller / build artifacts
+build/
+dist/
+*.spec.bak
+*.zip
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+tests/fixtures/
+
+# Editors / OS
+*.log
+*.tmp
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local sample files
+Output/*
+Input/*
