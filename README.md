@@ -6,11 +6,10 @@ Dự án được viết bằng Python (`tkinter`, `openpyxl`, `pdfplumber`) và
 
 ## Nguồn tham khảo
 
-File `template.xlsx` sử dụng trong dự án được tham khảo theo mẫu từ dự án **Captcha_Tracuuthue** – công cụ tra cứu hóa đơn online tự động theo lô, do tác giả **Nguyen Ngoc Tu** phát triển.
+File `template.xlsx` sử dụng trong dự án được tham khảo theo mẫu từ dự án tra cứu hóa đơn online tự động theo lô, do tác giả **Nguyen Ngoc Tu** phát triển.
 
-- **Tên dự án:** [Captcha_Tracuuthue](https://github.com/nntu/Captcha_Tracuuthue)
 - **Tác giả:** Nguyen Ngoc Tu
-- **GitHub Repository:** https://github.com/nntu/Captcha_Tracuuthue
+- **GitHub Repository:** https://github.com/nntu
 
 Xin ghi nhận và chân thành cảm ơn tác giả đã chia sẻ.
 
